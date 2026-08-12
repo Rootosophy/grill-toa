@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "If you use the TOA Questioning Method in your work, please cite this repository. Non-commercial use requires opening a GitHub Issue to notify the author and crediting the author in derivative works."
+title: "TOA Questioning Method (TOA询问法): A Question-by-Question Elicitation Protocol for Human-Guided AI"
+abstract: "A questioning protocol that keeps AI working under human guidance: the AI asks the user preset questions one at a time, waiting for each answer, with at most one follow-up and one clarification per question, plus an optional 'One more ask', then saves a structured record."
+authors:
+  - family-names: "tri-chinaroot"
+    given-names: ""
+    website: "https://github.com/tri-chinaroot"
+version: "1.0.0"
+date-released: "2026-08-12"
+repository-code: "https://github.com/tri-chinaroot/toa-questioning"
+license: "LicenseRef-custom-noncommercial-notice-attribution"
+keywords:
+  - "elicitation"
+  - "interview protocol"
+  - "human-ai interaction"
+  - "requirements"
+  - "questioning"
