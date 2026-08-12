@@ -42,7 +42,7 @@ AI:    ✅ Record saved: TOA-member-scenario-20260812-110500.md
 | 2 | **One at a time** | Ask 1 question + note remaining count; wait for the answer |
 | 3 | **Max 1 follow-up** | Per unclear answer |
 | 4 | **Max 1 clarification** | After the follow-up; that answer is final |
-| 5 | **One more ask** | One optional extra question after regular ones (same limits) |
+| 5 | **One more ask** (optional) | Only if the preceding Q&A surfaced a new question; otherwise skip |
 | 6 | **Save the record** | Generate `TOA-<project>-<timestamp>.md` full Q&A record |
 | 7 | **Wait for replies** | Never answer for the user; never fire multiple questions |
 

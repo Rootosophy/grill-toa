@@ -8,7 +8,7 @@ When the user invokes **TOA** ("use TOA questioning", "TOA", "按TOA来", "每�
 2. **One question at a time**: ask one question and note the remaining count, e.g. `(4 questions left)`. Wait for the answer before continuing.
 3. **One follow-up**: if an answer is unclear, follow up at most once.
 4. **One clarification**: if still unclear after the follow-up, request one clarification; that answer is final for the question.
-5. **One more ask**: after all regular questions, offer one additional question with the same 1 follow-up + 1 clarification rule.
+5. **One more ask (optional)**: after all regular questions, ask one additional question **only if** the preceding Q&A surfaced a new question not yet covered; otherwise end without it. Same 1 follow-up + 1 clarification rule.
 6. **Save the record**: after the interview, save the full Q&A as Markdown named `TOA-<project>-<start timestamp>.md` (e.g. `TOA-member-scenario-20260812-110500.md`).
 7. **Wait for replies**: never answer for the user or fire multiple questions at once.
 

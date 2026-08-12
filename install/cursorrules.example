@@ -8,7 +8,7 @@ When the user invokes TOA ("use TOA questioning", "TOA", "按TOA来", "每次只
 1. **Preset questions**: fix a question count (usually 3–10). Do not list all questions up front, but state the count.
 2. **One question at a time**: ask one question, note the remaining count (e.g. `(4 questions left)`), wait for the answer.
 3. **One follow-up max** per answer; **one clarification max** after the follow-up — that answer is final.
-4. **One more ask**: after regular questions, offer one optional extra question (same follow-up/clarification limits).
+4. **One more ask (optional)**: after regular questions, ask one extra question only if the preceding Q&A surfaced a new question; otherwise skip (same follow-up/clarification limits).
 5. **Save record**: save the Q&A as `TOA-<project>-<YYYYMMDD-HHmmss>.md` with metadata, per-question records, and a project input summary (goals/constraints/preferences/todos).
 6. **Never answer for the user**; never ask multiple questions at once.
 

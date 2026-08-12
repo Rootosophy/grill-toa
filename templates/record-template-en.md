@@ -23,6 +23,8 @@
 
 ## One More Ask
 
+> Omit this section if there is no new question.
+
 - **Extra question**: {{question}}
 - **Initial answer**:
 - **Follow-up** (if any): {{follow-up}} → **Follow-up answer**:
