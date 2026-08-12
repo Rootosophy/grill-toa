@@ -1,30 +1,109 @@
-# TOA Questioning Method (Question-by-Question Elicitation Protocol)
+# 🎯 TOA Questioning Method — Make AI Listen to You, Not Decide for You
 
-TOA is a **human-guided AI elicitation protocol**: the AI asks the user questions one at a time around a topic, waiting for each answer before continuing, thereby systematically injecting the user's intent into the task. Proposed by tri-chinaroot.
+> **One conversation. Seven rules. Turn any AI tool from "doing the work for you" into "taking orders from you."**
+> Proposed by [tri-chinaroot](https://github.com/tri-chinaroot) ｜ 中文版: [README_CN.md](README_CN.md)
 
-## Why TOA
+---
 
-- Keeps AI working **under human guidance**, not making decisions for humans;
-- Decision-oriented and fast-converging: each question offers A/B/C concrete options for the user to pick;
-- Systematic intent elicitation: a preset question count covers key dimensions without omission.
+## 😤 Ever had this experience?
 
-## Core Rules (7)
+You ask AI to "analyze our membership operations" — and it instantly produces a long, professional-looking answer that **isn't what you wanted at all**. Because it never knew your real intent, it made every decision for you.
 
-1. **Preset questions**: fix a number of questions based on the topic (usually 3–10). Do not list all questions up front, but you may state the count.
-2. **One question at a time**: ask a single question and note the remaining count, e.g. `(4 questions left)`. Wait for the answer before continuing.
-3. **One follow-up**: if an answer is unclear, you may follow up at most once.
-4. **One clarification**: if still unclear after the follow-up, request one clarification; that clarification answer is final for the question.
-5. **One more ask**: after all regular questions, one additional question is allowed, with the same 1 follow-up + 1 clarification rule.
-6. **Save the record**: after the interview, save the full Q&A record as Markdown named `TOA-<project>-<start timestamp>.md` (e.g. `TOA-member-scenario-20260812-110500.md`).
-7. **Wait for replies**: after asking a question, you must wait for the user's answer; never answer for the user or fire multiple questions at once.
+**TOA flips the script**: instead of answering first, the AI **interrogates you, one question at a time** — each question waits for your answer, injecting your judgment into every key decision point. **AI writing for you vs. AI writing under your command — that's the difference.**
 
-## How to Use
+---
 
-- Say "use TOA questioning" (or "TOA") to trigger the protocol;
-- Full method: [METHOD.md](METHOD.md);
-- Record template: [templates/record-template-en.md](templates/record-template-en.md);
-- 中文版: [README_CN.md](README_CN.md) / [METHOD_CN.md](METHOD_CN.md)
+## ⚡ How It Works in 30 Seconds
 
-## License
+```
+You:   Use TOA questioning, help me pick AI use cases
+AI:    Sure, 5 questions total (5 left)
+       Q1: Which scenario to validate first?
+       A Membership ops  B Support efficiency  C Data reports  D Other
+You:   A
+AI:    (4 left) Q2: Validation window?
+       A 2 weeks  B 4 weeks  C 8 weeks
+You:   4 weeks
+       ...(waiting for each answer; max 1 follow-up + 1 clarification per question)
+AI:    Regular questions done. Add one more ask?
+You:   Sure
+AI:    ✅ Record saved: TOA-member-scenario-20260812-110500.md
+```
 
-Free for non-commercial use; public use requires notifying the author via a GitHub Issue and attribution; commercial use requires separate agreement. See [LICENSE](LICENSE).
+**Your intent leads throughout**: the AI asks the right questions, you make the calls — **decision power stays with you.**
+
+---
+
+## 📜 The 7 Core Rules
+
+| # | Rule | Note |
+|---|---|---|
+| 1 | **Preset questions** | Fix a count based on the topic (3–10); state the count but don't list all |
+| 2 | **One at a time** | Ask 1 question + note remaining count; wait for the answer |
+| 3 | **Max 1 follow-up** | Per unclear answer |
+| 4 | **Max 1 clarification** | After the follow-up; that answer is final |
+| 5 | **One more ask** | One optional extra question after regular ones (same limits) |
+| 6 | **Save the record** | Generate `TOA-<project>-<timestamp>.md` full Q&A record |
+| 7 | **Wait for replies** | Never answer for the user; never fire multiple questions |
+
+**Full protocol**: [METHOD.md](METHOD.md) (with tips & failure modes) ｜ [METHOD_CN.md](METHOD_CN.md)
+
+---
+
+## 🚀 Get Started in 3 Steps
+
+```bash
+# Step 1: Download
+git clone https://github.com/tri-chinaroot/toa-questioning.git
+# Or download ZIP: repo page → Code → Download ZIP
+```
+
+**Step 2: Install into your AI tool** (pick one)
+
+| Tool | Install |
+|---|---|
+| **Claude Code** | `cp -r toa-questioning ~/.claude/skills/toa-questioning` |
+| **Codex (OpenAI)** | Copy the repo to `~/.codex/skills/toa-questioning/`, or copy `AGENTS.md` to your project root |
+| **Cursor** | Copy `install/cursorrules.example` to project root, rename to `.cursorrules` |
+| **Codebuddy (Tencent)** | Copy `install/CODEBUDDY.md` to project root |
+| **Workbuddy** | Copy `install/WORKBUDDY.md` to project root |
+| **Any tool (universal)** | Paste one line into custom instructions: "When I say 'use TOA questioning', ask one question at a time, wait for each answer, max 1 follow-up + 1 clarification per question, then save a record" |
+
+**Step 3: Trigger it** — say to your AI:
+
+> **"Use TOA questioning"**
+
+The AI should reply "N questions total" and ask only Q1, then wait. 🎉 Done!
+
+> 📖 Detailed install matrix & verification: [install/INSTALL.md](install/INSTALL.md)
+
+---
+
+## 🧩 Why TOA Works
+
+- **Systematic intent injection**: a preset question count covers key dimensions — no omissions, no skipping;
+- **Decision-oriented**: A/B/C concrete options per question — fast convergence, no open-ended rambling;
+- **Clear human-AI boundary**: the AI never decides for you; final judgment stays yours;
+- **Traceable**: full Q&A records are archived automatically — project inputs at a glance.
+
+---
+
+## 🗂 Repository Layout
+
+```
+toa-questioning/
+├── README.md / README_CN.md   # This guide (with install instructions)
+├── METHOD.md / METHOD_CN.md   # Full execution protocol (EN/CN)
+├── SKILL.md                   # Standard Agent Skill (Claude Code / Codex, etc.)
+├── AGENTS.md                  # Generic agent instructions (Codex / Cursor / Copilot, etc.)
+├── templates/                 # Record templates (EN/CN)
+├── install/                   # Per-tool install files (Cursor/Codebuddy/Workbuddy/guide)
+├── LICENSE                    # Custom license
+└── CITATION.cff               # Citation format
+```
+
+---
+
+## 📄 License
+
+Free for **non-commercial** use; before public use, open a GitHub Issue in this repository to notify the author and credit `tri-chinaroot`; **commercial use requires a separate agreement**. See [LICENSE](LICENSE).
