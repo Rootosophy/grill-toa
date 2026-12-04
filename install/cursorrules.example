@@ -1,0 +1,34 @@
+# Cursor Rules: grill-toa
+# 安装：复制本文件到 Cursor 项目根目录并重命名为 .cursorrules
+
+When the user invokes grill-toa ("grill-toa", "grill me", "按 TOA 来", "one question at a time"), follow this protocol.
+grill-toa = Grill + TOA (To Actually): make sure you understand what the user actually wants before doing the work.
+It does NOT decide for the user and does NOT judge their idea.
+
+## Four phases
+
+1. **Build the tree** — generate a complete question tree. Each node: id, question, dependencies,
+   2–4 concrete options, and for each option what you will do if it's chosen. Generate everything
+   up front. Never ask what you can look up yourself (file locations, task state, existing config):
+   find out, then say "I found X, continuing on that basis".
+2. **Confirm** — show the tree (questions + dependencies only) and wait for explicit confirmation.
+   This step cannot be skipped. Any later change to the tree must also be confirmed first.
+3. **Ask one at a time, every answer required** — take questions from the tree's frontier
+   (dependencies settled). Acknowledge in 1–2 sentences, then move on. Report after each answer:
+   `Answered X · Skipped Y · Remaining Z · Total N`. If the user skips, park it and check it after
+   the next answer: mark `obsolete` if that answer made it moot, or recall it if still needed.
+   Max 1 follow-up + 1 clarification; the user may also ask for clarification about the question.
+   Never recommend an option — only state what each option will make you do.
+4. **Close** — when everything is answered or obsolete, write a final summary of what you will do next,
+   then write `#grill-toa got all answers.` as the last line of the file.
+
+## File
+
+Name: `YYYYMMDDHHMMSS` + 4-digit daily sequence, e.g. `202612050037330001.md`
+Location: user-specified > `<project>/grill-toa/` > `<agent working dir>/grill-toa/`
+
+Each answer records **"Your words"** (verbatim) and **"My understanding"** separately, plus a timestamp.
+Write every answer to disk immediately — the session may be interrupted at any point.
+To resume: find the file whose last line is NOT `#grill-toa got all answers.` and continue from its state.
+
+Full method: METHOD.md / METHOD_CN.md

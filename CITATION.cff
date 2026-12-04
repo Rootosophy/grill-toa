@@ -1,0 +1,26 @@
+cff-version: 1.2.0
+message: "If you use grill-toa in your work, please cite this repository. Non-commercial use requires opening a GitHub Issue to notify the author and crediting the author in derivative works."
+title: "grill-toa (Grill + TOA): A Question-Tree Elicitation Protocol for Human-Guided AI"
+abstract: "A questioning protocol that makes the AI understand what the user actually wants before doing the work. The AI first generates a complete, dependency-ordered question tree and obtains the user's confirmation; it then asks one question at a time, requiring an answer to every question. Each answer is written to a Markdown file immediately, recording the user's verbatim words separately from the AI's interpretation. The interview is finished only when the file's last line reads '#grill-toa got all answers.'"
+authors:
+  - family-names: "Rootosophy"
+    given-names: ""
+    website: "https://github.com/Rootosophy"
+version: "2.0.0"
+date-released: "2026-12-05"
+repository-code: "https://github.com/Rootosophy/grill-toa"
+license: "LicenseRef-custom-noncommercial-notice-attribution"
+keywords:
+  - "elicitation"
+  - "interview protocol"
+  - "question tree"
+  - "human-ai interaction"
+  - "requirements"
+  - "questioning"
+preferred-citation:
+  type: software
+  title: "grill-toa: Grill + TOA (To Actually)"
+  authors:
+    - family-names: "Rootosophy"
+  version: "2.0.0"
+  date-released: "2026-12-05"
